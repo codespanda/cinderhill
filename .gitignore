@@ -1,0 +1,10 @@
+# made by Python and by our tools
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+docs/
+
+# secrets stay at home
+.env
