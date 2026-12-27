@@ -3,7 +3,7 @@
 from cinderhill.prices import price
 
 
-def line(text: str, cents: int) -> str:
+def line(text, cents: int) -> str:
     return f"{text:<12}{cents / 100:>6.2f}"
 
 
